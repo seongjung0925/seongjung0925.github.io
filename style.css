@@ -129,6 +129,9 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
 .ext { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; color: #3b5f9e; text-decoration: none; border-bottom: 1px solid #c9d6ee; }
 .ext:hover { color: #1f3a5f; border-color: #1f3a5f; }
 
+.award { margin: 6px 0 0; font-size: 14px; font-weight: 700; color: #1f3a5f; }
+.award::before { content: "🏆"; margin-right: 6px; font-size: 13px; }
+
 /* certificates */
 .sub { font-size: 14px !important; color: var(--muted); font-weight: 600; letter-spacing: .02em; margin: 0 0 14px !important; }
 .sub:not(:first-child) { margin-top: 40px !important; }
