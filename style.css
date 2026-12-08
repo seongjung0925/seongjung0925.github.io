@@ -106,6 +106,18 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
 .timeline .title { margin: 0; font-weight: 500; }
 .timeline .meta { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
 
+.timeline.compact li { padding-bottom: 14px; }
+.timeline.compact li + li { padding-top: 14px; }
+.hours { font-size: 12px; color: var(--muted); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-left: 4px; white-space: nowrap; }
+
+/* certificates */
+.sub { font-size: 14px !important; color: var(--muted); font-weight: 600; letter-spacing: .02em; margin: 0 0 14px !important; }
+.sub:not(:first-child) { margin-top: 40px !important; }
+.cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.cards li { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; }
+.cards strong { font-size: 16px; line-height: 1.45; }
+.cards .meta { color: var(--muted); font-size: 13px; }
+
 /* contact */
 .info { margin: 0; display: grid; gap: 0; }
 .info div { display: grid; grid-template-columns: 110px 1fr; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--line); }
