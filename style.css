@@ -126,6 +126,9 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
 .badge { display: inline-block; vertical-align: 2px; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; letter-spacing: .02em; background: #eef2fa; color: #3b5f9e; }
 .badge.oral { background: #1f3a5f; color: #fff; }
 
+.ext { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; color: #3b5f9e; text-decoration: none; border-bottom: 1px solid #c9d6ee; }
+.ext:hover { color: #1f3a5f; border-color: #1f3a5f; }
+
 /* certificates */
 .sub { font-size: 14px !important; color: var(--muted); font-weight: 600; letter-spacing: .02em; margin: 0 0 14px !important; }
 .sub:not(:first-child) { margin-top: 40px !important; }
