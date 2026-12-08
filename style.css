@@ -103,6 +103,8 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
 .steps p { margin: 2px 0 0; color: var(--muted); font-size: 15px; }
 .diagram { margin: 0; padding: 20px; background: var(--soft); border-radius: 16px; }
 .diagram svg { display: block; width: 100%; height: auto; }
+.diagram.ir { background: #0f0a26; box-shadow: inset 0 0 0 1px rgba(255,255,255,.04), 0 12px 32px rgba(15,10,38,.18); }
+.diagram.ir figcaption { color: rgba(255,255,255,.55); }
 .diagram figcaption { margin-top: 8px; font-size: 12px; color: var(--muted); text-align: center; }
 
 .tags { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
