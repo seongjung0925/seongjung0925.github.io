@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="glow" aria-hidden="true"></div>
 
 <header class="topbar">
   <div class="wrap topbar-inner">
@@ -36,8 +37,8 @@
     <div class="hero-text">
       <p class="eyebrow">Advanced Thermal Energy Laboratory · ATEL</p>
       <h1>
-        <span class="ko">액체금속으로 반도체의 열을 빠르게 빼내는 연구를 하고 있습니다.</span>
-        <span class="en">I research how liquid metal can pull heat out of semiconductors, fast.</span>
+        <span class="ko">Liquid metal 기반<br>Thermal Interface Material을 연구합니다.</span>
+        <span class="en">Researching liquid metal-based<br>thermal interface materials.</span>
       </h1>
       <p class="who">
         <strong><span class="ko">이성중</span><span class="en">Seongjung Lee</span></strong>
@@ -60,12 +61,16 @@
     <h2 class="section-title"><span class="ko">연구</span><span class="en">Research</span></h2>
     <div class="section-body">
       <h3>
-        <span class="ko">액체금속 기반 반도체 냉각</span>
-        <span class="en">Liquid metal semiconductor cooling</span>
+        <span class="ko">액체금속 기반 열계면소재 (Liquid Metal-based TIM)</span>
+        <span class="en">Liquid metal-based thermal interface materials (TIM)</span>
       </h3>
       <p class="lead">
-        <span class="ko">칩과 방열판 사이의 미세한 틈은 공기로 채워져 열이 잘 빠지지 않습니다. 열전도도가 높은 갈륨 기반 액체금속을 열계면소재(TIM)로 써서 이 틈을 메우고, 반도체에서 나는 열을 더 빠르게 방열판으로 옮기는 방법을 연구합니다.</span>
-        <span class="en">The microscopic gaps between a chip and its heat sink trap air, which blocks heat flow. I study gallium-based liquid metals as thermal interface materials (TIMs) that fill those gaps and move heat from the semiconductor to the heat sink more quickly.</span>
+        <span class="ko">반도체 칩과 방열판은 매끈해 보여도 표면에 미세한 요철이 있어, 실제로 맞닿는 면적이 생각보다 작습니다. 그 사이의 빈틈은 열을 잘 전달하지 못하는 공기로 채워지기 때문에, 칩에서 난 열이 방열판까지 가는 길이 막히게 됩니다. 열계면소재(Thermal Interface Material, TIM)는 이 틈을 채워 열이 지나갈 길을 만들어 주는 소재입니다.</span>
+        <span class="en">A chip and a heat sink look smooth, but microscopic roughness means they touch over only a small fraction of their area. The gaps fill with air, which conducts heat poorly, so heat from the chip struggles to reach the heat sink. A thermal interface material (TIM) fills those gaps and gives the heat a path to follow.</span>
+      </p>
+      <p class="lead">
+        <span class="ko">저는 상온에서 액체 상태인 갈륨–인듐 액체금속(EGaIn)을 TIM의 기지로 사용합니다. 액체라서 표면의 굴곡을 따라 빈틈없이 퍼지고, 금속이라 일반 서멀 페이스트보다 열을 잘 전달합니다. 여기에 구리 입자와 그래핀 산화물 같은 고체 필러를 섞어, 액체금속 내부에 열이 이어서 흐르는 경로를 만들고 열전달 성능을 더 끌어올리는 연구를 하고 있습니다.</span>
+        <span class="en">I use a gallium–indium liquid metal (EGaIn), which is liquid at room temperature, as the base of the TIM. Being liquid, it spreads into every surface irregularity; being metal, it carries heat far better than ordinary thermal paste. I add solid fillers such as copper particles and graphene oxide to build connected heat paths inside the liquid metal and push its thermal performance further.</span>
       </p>
 
       <div class="explainer">
@@ -73,74 +78,106 @@
           <li>
             <span class="num">1</span>
             <div>
-              <strong><span class="ko">발열</span><span class="en">Heat generation</span></strong>
-              <p><span class="ko">반도체 칩이 동작하면서 좁은 면적에 열이 집중됩니다.</span><span class="en">A running chip concentrates heat in a small area.</span></p>
+              <strong><span class="ko">틈 메우기</span><span class="en">Fill the gap</span></strong>
+              <p><span class="ko">액체금속이 칩과 방열판 사이의 미세한 틈을 채워 공기층을 없앱니다.</span><span class="en">Liquid metal fills the microscopic gap between chip and heat sink, removing the air layer.</span></p>
             </div>
           </li>
           <li>
             <span class="num">2</span>
             <div>
-              <strong><span class="ko">전도</span><span class="en">Conduction</span></strong>
-              <p><span class="ko">상온에서 액체인 금속이 표면의 굴곡을 빈틈없이 채워 열저항을 낮춥니다.</span><span class="en">A metal that is liquid at room temperature fills surface roughness and lowers thermal resistance.</span></p>
+              <strong><span class="ko">열 경로 만들기</span><span class="en">Build heat paths</span></strong>
+              <p><span class="ko">액체금속 속 필러들이 서로 이어지며 열이 빠르게 지나가는 길이 생깁니다.</span><span class="en">Fillers inside the liquid metal connect to form fast lanes for heat.</span></p>
             </div>
           </li>
           <li>
             <span class="num">3</span>
             <div>
-              <strong><span class="ko">방열</span><span class="en">Dissipation</span></strong>
-              <p><span class="ko">전달된 열은 방열판을 통해 주변으로 빠져나가 칩 온도가 낮게 유지됩니다.</span><span class="en">The heat sink releases that heat, keeping the chip cooler.</span></p>
+              <strong><span class="ko">방열</span><span class="en">Dissipate</span></strong>
+              <p><span class="ko">TIM을 지난 열이 방열판으로 빠져나가 칩 온도가 낮게 유지됩니다.</span><span class="en">Heat passes through the TIM into the heat sink, keeping the chip cool.</span></p>
             </div>
           </li>
         </ol>
 
         <figure class="diagram">
-          <svg viewBox="0 0 320 220" role="img" aria-label="칩, 액체금속 층, 방열판 구조 개념도">
-            <!-- heat sink fins -->
-            <g fill="#e6ebf2">
-              <rect x="50"  y="20" width="14" height="60" rx="3"/>
-              <rect x="82"  y="20" width="14" height="60" rx="3"/>
-              <rect x="114" y="20" width="14" height="60" rx="3"/>
-              <rect x="146" y="20" width="14" height="60" rx="3"/>
-              <rect x="178" y="20" width="14" height="60" rx="3"/>
-              <rect x="210" y="20" width="14" height="60" rx="3"/>
-              <rect x="242" y="20" width="14" height="60" rx="3"/>
-            </g>
-            <rect x="40" y="78" width="240" height="26" rx="4" fill="#d4dce8"/>
-            <!-- liquid metal layer -->
-            <rect x="70" y="104" width="180" height="14" fill="#9aa9bd"/>
-            <rect x="70" y="104" width="180" height="14" fill="url(#lm)"/>
-            <!-- chip -->
-            <rect x="70" y="118" width="180" height="40" rx="3" fill="#1f3a5f"/>
-            <rect x="40" y="158" width="240" height="14" rx="3" fill="#c9d1dc"/>
-            <!-- heat arrows -->
-            <g stroke="#e4572e" stroke-width="2.5" fill="none" stroke-linecap="round">
-              <path d="M120 150 V92"/><path d="M114 98 L120 90 L126 98"/>
-              <path d="M160 150 V92"/><path d="M154 98 L160 90 L166 98"/>
-              <path d="M200 150 V92"/><path d="M194 98 L200 90 L206 98"/>
-            </g>
+          <svg viewBox="0 0 360 230" role="img" aria-label="방열판, TIM(액체금속 복합재), 반도체 칩이 쌓인 구조 개념도">
             <defs>
               <linearGradient id="lm" x1="0" x2="1">
-                <stop offset="0" stop-color="#b8c4d4"/><stop offset=".5" stop-color="#eef2f7"/><stop offset="1" stop-color="#b8c4d4"/>
+                <stop offset="0" stop-color="#aebbcc"/><stop offset=".5" stop-color="#e9eef5"/><stop offset="1" stop-color="#aebbcc"/>
               </linearGradient>
             </defs>
-            <g font-size="11" fill="#5b6675" font-family="Pretendard, sans-serif">
-              <text x="290" y="56" text-anchor="end" class="lbl-ko">방열판</text>
-              <text x="290" y="56" text-anchor="end" class="lbl-en">Heat sink</text>
-              <text x="296" y="115" text-anchor="end" class="lbl-ko">액체금속</text>
-              <text x="296" y="115" text-anchor="end" class="lbl-en">Liquid metal</text>
-              <text x="160" y="142" text-anchor="middle" fill="#fff" class="lbl-ko">반도체 칩</text>
-              <text x="160" y="142" text-anchor="middle" fill="#fff" class="lbl-en">Chip</text>
+            <!-- heat sink -->
+            <g fill="#e3e8ef">
+              <rect x="50"  y="18" width="13" height="62" rx="3"/>
+              <rect x="80"  y="18" width="13" height="62" rx="3"/>
+              <rect x="110" y="18" width="13" height="62" rx="3"/>
+              <rect x="140" y="18" width="13" height="62" rx="3"/>
+              <rect x="170" y="18" width="13" height="62" rx="3"/>
+              <rect x="200" y="18" width="13" height="62" rx="3"/>
+              <rect x="230" y="18" width="13" height="62" rx="3"/>
+            </g>
+            <rect x="40" y="78" width="216" height="24" rx="4" fill="#cfd8e4"/>
+
+            <!-- TIM layer (highlighted) -->
+            <rect x="66" y="102" width="164" height="22" fill="url(#lm)"/>
+            <g fill="#c4733f">
+              <circle cx="78" cy="110" r="3.2"/><circle cx="92" cy="116" r="3.2"/><circle cx="106" cy="109" r="3.2"/>
+              <circle cx="121" cy="116" r="3.2"/><circle cx="136" cy="110" r="3.2"/><circle cx="150" cy="117" r="3.2"/>
+              <circle cx="165" cy="109" r="3.2"/><circle cx="180" cy="116" r="3.2"/><circle cx="195" cy="110" r="3.2"/>
+              <circle cx="209" cy="116" r="3.2"/><circle cx="221" cy="109" r="3.2"/>
+            </g>
+            <g stroke="#5b6675" stroke-width="1.6" stroke-linecap="round">
+              <path d="M80 112 L90 115"/><path d="M108 110 L119 115"/><path d="M138 111 L148 116"/>
+              <path d="M167 110 L178 115"/><path d="M197 111 L207 115"/>
+            </g>
+            <rect x="62" y="99" width="172" height="28" rx="5" fill="none" stroke="#3b5f9e" stroke-width="2" stroke-dasharray="5 3"/>
+
+            <!-- chip -->
+            <rect x="66" y="124" width="164" height="40" rx="3" fill="#1f3a5f"/>
+            <rect x="40" y="164" width="216" height="14" rx="3" fill="#c9d1dc"/>
+
+            <!-- heat arrows -->
+            <g stroke="#e4572e" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M112 156 V88"/><path d="M106 94 L112 86 L118 94"/>
+              <path d="M148 156 V88"/><path d="M142 94 L148 86 L154 94"/>
+              <path d="M184 156 V88"/><path d="M178 94 L184 86 L190 94"/>
+            </g>
+
+            <!-- labels -->
+            <g font-family="Pretendard, sans-serif" font-size="11" fill="#5b6675">
+              <path d="M256 50 H276" stroke="#c3cad4"/>
+              <text x="280" y="54" class="lbl-ko">방열판</text>
+              <text x="280" y="54" class="lbl-en">Heat sink</text>
+
+              <path d="M234 113 H276" stroke="#3b5f9e" stroke-width="1.5"/>
+              <rect x="278" y="100" width="74" height="28" rx="6" fill="#3b5f9e"/>
+              <text x="315" y="113" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">TIM</text>
+              <text x="315" y="124" text-anchor="middle" fill="#dbe5f5" font-size="8.5" class="lbl-ko">액체금속 + 필러</text>
+              <text x="315" y="124" text-anchor="middle" fill="#dbe5f5" font-size="8.5" class="lbl-en">Liquid metal + fillers</text>
+
+              <path d="M230 144 H276" stroke="#c3cad4"/>
+              <text x="280" y="148" class="lbl-ko">반도체 칩</text>
+              <text x="280" y="148" class="lbl-en">Chip</text>
+
+              <circle cx="60" cy="204" r="3.2" fill="#c4733f"/>
+              <text x="68" y="208" class="lbl-ko">구리 입자</text>
+              <text x="68" y="208" class="lbl-en">Copper particle</text>
+              <path d="M140 204 L152 204" stroke="#5b6675" stroke-width="1.6" stroke-linecap="round"/>
+              <text x="158" y="208" class="lbl-ko">그래핀 산화물</text>
+              <text x="158" y="208" class="lbl-en">Graphene oxide</text>
+              <path d="M240 204 V196 M235 200 L240 194 L245 200" stroke="#e4572e" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+              <text x="252" y="208" class="lbl-ko">열 흐름</text>
+              <text x="252" y="208" class="lbl-en">Heat flow</text>
             </g>
           </svg>
-          <figcaption><span class="ko">원리를 나타낸 개념 그림이며 실험 데이터가 아닙니다.</span><span class="en">A conceptual illustration, not experimental data.</span></figcaption>
+          <figcaption><span class="ko">원리를 나타낸 개념 그림이며 실험 데이터가 아닙니다. 점선 상자가 TIM이 들어가는 위치입니다.</span><span class="en">A conceptual illustration, not experimental data. The dashed box marks where the TIM sits.</span></figcaption>
         </figure>
       </div>
 
       <ul class="tags">
         <li>Thermal Interface Material</li>
-        <li>Liquid Metal</li>
+        <li>Liquid Metal (EGaIn)</li>
+        <li>Composite Fillers</li>
         <li>Semiconductor Cooling</li>
-        <li>Thermal Management</li>
       </ul>
     </div>
   </section>
@@ -370,6 +407,23 @@
     buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.setLang); }); });
     var saved; try { saved = localStorage.getItem('lang'); } catch (e) {}
     if (saved === 'en' || saved === 'ko') setLang(saved);
+  })();
+</script>
+<script>
+  (function () {
+    var glow = document.querySelector('.glow');
+    if (!glow || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    var x = 0, y = 0, raf = 0;
+    window.addEventListener('pointermove', function (e) {
+      x = e.clientX; y = e.clientY;
+      if (!raf) raf = requestAnimationFrame(function () {
+        glow.style.setProperty('--mx', x + 'px');
+        glow.style.setProperty('--my', y + 'px');
+        glow.classList.add('on');
+        raf = 0;
+      });
+    }, { passive: true });
+    document.documentElement.addEventListener('mouseleave', function () { glow.classList.remove('on'); });
   })();
 </script>
 </body>

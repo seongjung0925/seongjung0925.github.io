@@ -24,6 +24,17 @@ body {
 a { color: inherit; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 
+/* mouse-follow light */
+.glow {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(560px circle at var(--mx, 50%) var(--my, 30%), rgba(76, 110, 180, .16), rgba(76, 110, 180, .06) 40%, transparent 70%);
+  opacity: 0; transition: opacity .4s ease;
+}
+.glow.on { opacity: 1; }
+main, .footer { position: relative; z-index: 1; }
+.topbar { z-index: 10; }
+@media (prefers-reduced-motion: reduce) { .glow { display: none; } }
+
 /* language toggle */
 html[data-lang="ko"] .en, html[data-lang="en"] .ko { display: none; }
 html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
