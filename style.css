@@ -132,6 +132,13 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
 .award { margin: 6px 0 0; font-size: 14px; font-weight: 700; color: #1f3a5f; }
 .award::before { content: "🏆"; margin-right: 6px; font-size: 13px; }
 
+/* skills */
+.skill-groups { display: grid; gap: 28px; }
+.skill-groups .sub { margin-bottom: 10px !important; }
+.chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { font-size: 14px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.7); }
+.chip-note { color: var(--muted); font-size: 12px; margin-left: 4px; }
+
 /* certificates */
 .sub { font-size: 14px !important; color: var(--muted); font-weight: 600; letter-spacing: .02em; margin: 0 0 14px !important; }
 .sub:not(:first-child) { margin-top: 40px !important; }
