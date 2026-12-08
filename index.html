@@ -507,8 +507,30 @@
 
 <footer class="footer wrap">
   <span>© 2026 Seongjung Lee</span>
-  <img class="visitors" src="https://api.visitorbadge.io/api/visitors?path=seongjung0925.github.io&label=VISITORS&labelColor=%23f5f7fa&countColor=%231f3a5f&style=flat-square&labelStyle=upper" alt="방문자 수" height="20" loading="lazy">
+  <div class="visitors" aria-label="방문자 수">
+    <span><span class="ko">오늘</span><span class="en">Today</span> <b id="v-today">–</b></span>
+    <span><span class="ko">누적</span><span class="en">Total</span> <b id="v-total">–</b></span>
+  </div>
 </footer>
+<script>
+  (function () {
+    var API = 'https://abacus.jasoncameron.dev', NS = 'seongjung0925-github-io';
+    // today's date in Korea time (UTC+9)
+    var d = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
+    var seen = false; try { seen = localStorage.getItem('visited') === d; } catch (e) {}
+    function count(key) {
+      return fetch(API + (seen ? '/get/' : '/hit/') + NS + '/' + key)
+        .then(function (r) { return r.ok ? r.json() : { value: 0 }; })
+        .then(function (j) { return j.value || 0; })
+        .catch(function () { return null; });
+    }
+    Promise.all([count('d' + d), count('total')]).then(function (v) {
+      if (v[0] !== null) document.getElementById('v-today').textContent = v[0].toLocaleString();
+      if (v[1] !== null) document.getElementById('v-total').textContent = v[1].toLocaleString();
+      if (!seen && v[1] !== null) { try { localStorage.setItem('visited', d); } catch (e) {} }
+    });
+  })();
+</script>
 
 <script>
   (function () {
