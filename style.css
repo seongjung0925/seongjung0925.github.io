@@ -123,6 +123,9 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
 .timeline.compact li + li { padding-top: 14px; }
 .hours { font-size: 12px; color: var(--muted); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-left: 4px; white-space: nowrap; }
 
+.badge { display: inline-block; vertical-align: 2px; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; letter-spacing: .02em; background: #eef2fa; color: #3b5f9e; }
+.badge.oral { background: #1f3a5f; color: #fff; }
+
 /* certificates */
 .sub { font-size: 14px !important; color: var(--muted); font-weight: 600; letter-spacing: .02em; margin: 0 0 14px !important; }
 .sub:not(:first-child) { margin-top: 40px !important; }
