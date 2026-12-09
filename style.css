@@ -75,7 +75,8 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
 .btn.primary { background: var(--text); border-color: var(--text); color: #fff; }
 .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
 .portrait { margin: 0; }
-.contact-body { display: grid; grid-template-columns: 150px 1fr; gap: 32px; align-items: start; }
+.contact-body { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: start; }
+.contact-body .portrait img { border-radius: 14px; }
 .portrait img {
   display: block; width: 100%; height: auto; aspect-ratio: 415 / 531; object-fit: cover;
   border-radius: 20px; background: var(--soft);
@@ -170,8 +171,7 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
   .nav a { white-space: nowrap; font-size: 14px; }
   .nav a:last-child { padding-right: 28px; }
   .hero { padding-top: 56px; padding-bottom: 56px; }
-  .contact-body { grid-template-columns: 1fr; gap: 20px; }
-  .contact-body .portrait { max-width: 120px; }
+  .contact-body { grid-template-columns: 84px 1fr; gap: 16px; }
   .section { grid-template-columns: 1fr; gap: 16px; padding-top: 48px; padding-bottom: 48px; }
   .explainer { grid-template-columns: 1fr; }
 }
