@@ -75,8 +75,9 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
 .btn.primary { background: var(--text); border-color: var(--text); color: #fff; }
 .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
 .portrait { margin: 0; }
-.contact-body { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: start; }
-.contact-body .portrait img { border-radius: 14px; }
+.contact-body { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: stretch; }
+.contact-body .portrait { position: relative; }
+.contact-body .portrait img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; object-position: center 20%; border-radius: 16px; }
 .portrait img {
   display: block; width: 100%; height: auto; aspect-ratio: 415 / 531; object-fit: cover;
   border-radius: 20px; background: var(--soft);
@@ -171,7 +172,9 @@ html[data-lang="ko"] .lbl-en, html[data-lang="en"] .lbl-ko { display: none; }
   .nav a { white-space: nowrap; font-size: 14px; }
   .nav a:last-child { padding-right: 28px; }
   .hero { padding-top: 56px; padding-bottom: 56px; }
-  .contact-body { grid-template-columns: 84px 1fr; gap: 16px; }
+  .contact-body { grid-template-columns: 1fr; gap: 20px; }
+  .contact-body .portrait { max-width: 120px; }
+  .contact-body .portrait img { position: static; height: auto; aspect-ratio: 415 / 531; }
   .section { grid-template-columns: 1fr; gap: 16px; padding-top: 48px; padding-bottom: 48px; }
   .explainer { grid-template-columns: 1fr; }
 }
